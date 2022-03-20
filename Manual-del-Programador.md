@@ -7,3 +7,8 @@
 1.  Definición y descripción de variables usadas en el sistema.
 1.  Diccionario de datos
 1.  Descripción de módulos o procesos detallando Entrada-Proceso-Salida.
+
+
+Elementos que debe incluir el manual del programador:
+
+Estructura de datos y características físicas y lógicas de los archivos usados. Detalle de las condiciones especiales de ejecución tales como banderas, palabras claves, prerrequisitos, usos específicos de recursos. Descripción de interfaces con otros sistemas o aplicaciones. Bitácora de cambios dentro de los mismos códigos fuentes que incluya el responsable del cambio, la fecha y la descripción del cambio.
