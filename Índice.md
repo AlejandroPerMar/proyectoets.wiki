@@ -14,7 +14,7 @@
 
 > 1.7 Manual de Referencia
 
-### 2. Manual del programador.
+### [2. Manual del Programador](https://github.com/AlejandroPerMar/proyectoets/wiki/Manual-del-Programador)
 
 > 2.1 Introducción
 
