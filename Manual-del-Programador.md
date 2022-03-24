@@ -1,5 +1,6 @@
 <h1> Índice </h1>
-1. 
+
+1. Introducción
 
 1.  Objetivos
 
@@ -17,6 +18,8 @@
 
 1.  Descripción de módulos o procesos detallando Entrada-Proceso-Salida.
 
+
+***
 
 
 Elementos que debe incluir el manual del programador:
@@ -40,3 +43,4 @@ Estructura de datos y características físicas y lógicas de los archivos usado
 <h2>1.  Diccionario de datos</h2>
 
 <h2>1.  Descripción de módulos o procesos detallando Entrada-Proceso-Salida.</h2>
+ 
