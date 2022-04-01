@@ -1,3 +1,4 @@
+<div align="justify">
 <h2>Índice</h2>
 
 1. Introducción
@@ -23,3 +24,4 @@
 <h2>5. Explicación genérica de las fases del sistema</h2>
 <h2>6. Iniciación al uso del sistema</h2>
 <h2>7. Manual de Referencia</h2>
+</div>
