@@ -1,3 +1,4 @@
+<div align="justify">
 <h1> Índice </h1>
 
 1. Introducción
@@ -44,3 +45,4 @@ Estructura de datos y características físicas y lógicas de los archivos usado
 
 <h2>1.  Descripción de módulos o procesos detallando Entrada-Proceso-Salida.</h2>
  
+</div>
