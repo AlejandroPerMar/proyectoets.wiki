@@ -1,3 +1,4 @@
+<div align="justify">
 <h2>Diagrama de Casos de Uso </h2>
 El diagrama de Casos de Uso define la lista de pasos que definen la interacción entre un actor y el sistema propiamente dicho.
 
@@ -694,3 +695,4 @@ El diagrama de Casos de Uso define la lista de pasos que definen la interacción
         </tr>
     </tbody>
 </table>
+</div>
