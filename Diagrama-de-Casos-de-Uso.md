@@ -3,7 +3,7 @@
 El diagrama de Casos de Uso define la lista de pasos que definen la interacción entre un actor y el sistema propiamente dicho.
 
 <div align="center">
-  <img src="https://github.com/AlejandroPerMar/proyectoets/blob/4def5708882ea4507e56e8c53dfd0b7ec561d1ae/Imagenes/diagramaCasosUso.png" width="650px" />
+  <img src="https://github.com/AlejandroPerMar/proyectoets/blob/adeb16d477af856ed53e4ba529460f026bfb4d6b/Diagramas/DiagramaCasoDeUso.jpg" width="650px" />
 </div>
 
 <h2> Especificaciones de los casos de uso </h2>
