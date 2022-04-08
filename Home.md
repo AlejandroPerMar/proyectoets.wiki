@@ -1,10 +1,12 @@
 <div align="justify">
-<h1>Pagina principal del proyecto de ETS. </h1>
+<h1>Página principal del proyecto de ETS. </h1>
 
-GPPpuerto es un proyecto donde se busca facilitar al usuario la busquedad de conocimientos e información sobre la categoría automovilística del F1. También el usuario podrá editar informacíon siempre que este sea registrado, teniendo interacción con el usuario.
+GPPpuerto es una aplicación que busca facilitar al usuario la búsqueda de conocimientos e información sobre la competición de automovilismo internacional Fórmula 1. El usuario podrá, siempre que esté registrado,  editar información.
 
+</div>
 
-Colaboración de: Samuel y Alejandro.
+<div align="center">
 
-![](https://github.com/AlejandroPerMar/proyectoets/blob/develop/Imagenes/logo.png)
+<img src = "https://github.com/AlejandroPerMar/proyectoets/blob/develop/Imagenes/logo.png" width = "400"/>
+
 </div>
