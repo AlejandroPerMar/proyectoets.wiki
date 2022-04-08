@@ -21,7 +21,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>The search is made by the name of the driver that the user introduced</td>
+            <td>The search is made by using the name of the driver that the user introduced</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -68,7 +68,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>Se busca por el nombre del piloto o vehiculo que el User ha introducido</td>
+            <td>The search is made by using the name of the driver or car involved that the user introduced</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -115,7 +115,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>Se busca por el nombre del Equipo que el User ha introducido</td>
+            <td>The search is made by using the name of the team that the user introduced</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -162,7 +162,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>Se busca por el nombre del Campeon que el User ha introducido</td>
+            <td>The search is made by using the name of the champion that the user introduced</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -209,7 +209,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>Se busca por el nombre del Vehiculo que el User ha introducido</td>
+            <td>The search is made by using the name of the car that the user introduced</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -256,7 +256,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>Se busca por el Año que el User ha introducido</td>
+            <td>The search is made by using the year that the user introduced</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -303,7 +303,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>Se busca por el nombre del Circuito que el User ha introducido</td>
+            <td>The search is made by using the name of the track that the user introduced</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -350,7 +350,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Description</td>
-            <td>El User edita la información en la aplicación</td>
+            <td>The User modifies the information in the app</td>
         </tr>
         <tr>
             <td>Basic Flow</td>
@@ -358,7 +358,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Pre-conditions</td>
-            <td>El User debe de estar registrado.</td>
+            <td>User must to be sign up</td>
         </tr>
         <tr>
             <td>Post-conditions</td>
@@ -366,7 +366,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Requirements</td>
-            <td>Registrarse.</td>
+            <td>Sign Up</td>
         </tr>
         <tr>
             <td>Notes</td>
@@ -377,7 +377,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
             <td>Alejandro Pérez Martín and Samuel González Machado</td>
         </tr>
         <tr>
-            <td>Fecha</td>
+            <td>Date</td>
             <td>24-03-2022</td>
         </tr>
     </tbody>
