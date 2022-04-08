@@ -400,7 +400,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
             <td> </td>
         </tr>
         <tr>
-            <td>Referencias</td>
+            <td>References</td>
             <td>Search for Driver, Search for Accidents, Search for Team, Search for Champion, Search for Car, Search for Year, Search for Track, Edit Information.</td>
         </tr>
         <tr>
