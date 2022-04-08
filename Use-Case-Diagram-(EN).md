@@ -135,7 +135,7 @@ The Use Case Diagram is the description of the step-by-step list that defines th
         </tr>
         <tr>
             <td>Notes</td>
-            <td>Aditional Notes</td>
+            <td></td>
         </tr>
         <tr>
             <td>Author</td>
