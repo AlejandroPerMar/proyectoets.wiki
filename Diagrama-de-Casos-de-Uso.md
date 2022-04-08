@@ -1,6 +1,6 @@
 <div align="justify">
 <h2>Diagrama de Casos de Uso </h2>
-El diagrama de Casos de Uso define la lista de pasos que definen la interacción entre un actor y el sistema propiamente dicho.
+El diagrama de Casos de Uso es la descripción de la lista de pasos que definen la interacción entre un actor y el sistema propiamente dicho.
 
 <div align="center">
   <img src="https://github.com/AlejandroPerMar/proyectoets/blob/adeb16d477af856ed53e4ba529460f026bfb4d6b/Diagramas/DiagramaCasoDeUso.jpg" width="650px" />
